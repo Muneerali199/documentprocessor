@@ -46,6 +46,7 @@ type AIModel =
   | 'gemini-1.5-flash' | 'gemini-1.5-pro' | 'gemini-1.5-ultra';
 
 interface ApiKeys {
+  [key: string]: string;
   openai: string;
   anthropic: string;
   google: string;
